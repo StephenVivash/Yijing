@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ValueSequencer/ValueSequencer.csproj" />
+  <Project Path="Yijing.server/Yijing.AppHost/Yijing.AppHost.csproj" />
+  <Project Path="Yijing.server/Yijing.Hexagram/Yijing.Hexagram.csproj" />
+  <Project Path="Yijing.server/Yijing.McpStdio/Yijing.McpStdio.csproj" />
+  <Project Path="Yijing.server/Yijing.ServiceDefaults/Yijing.ServiceDefaults.csproj" />
+  <Project Path="Yijing.server/Yijing.Server/Yijing.Server.csproj" />
+</Solution>

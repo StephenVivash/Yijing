@@ -52,7 +52,7 @@ def access_table(conn, table):
 	return results
 
 """
-	db_path = 'C:\Src\Yijing\YijingDb\Yijing.db'
+	db_path = 'C:\\Src\\Yijing\\YijingDb\\Yijing.db'
 	conn = sqlite3.connect(db_path)
 	sequences = access_table(conn,"Sequences")
 	for sequence in sequences:

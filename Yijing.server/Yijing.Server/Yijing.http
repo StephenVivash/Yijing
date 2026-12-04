@@ -1,0 +1,16 @@
+@Yijing_HostAddress = http://localhost:5239
+
+GET {{Yijing_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Yijing_HostAddress}}/hexagram/auto-cast
+Accept: text/plain
+
+###
+
+POST {{Yijing_HostAddress}}/hexagram/auto-cast
+Accept: text/plain
+
+###
